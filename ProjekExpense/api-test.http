@@ -1,0 +1,98 @@
+### Tambah Pengeluaran
+POST http://127.0.0.1:8000/api/expenses
+Content-Type: application/json
+
+{
+    "name": "Makan Siang",
+    "amount": 25000,
+    "category": "Makanan",
+    "date": "2026-08-12",
+    "note": "Makan di kantin"
+}
+
+### Ambil Semua Pengeluaran
+GET http://127.0.0.1:8000/api/expenses
+Accept: application/json
+
+### Update Pengeluaran
+PUT http://127.0.0.1:8000/api/expenses/1
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Makan Siang",
+    "amount": 30000,
+    "category": "Makanan",
+    "date": "2026-08-12",
+    "note": "Makan di restoran"
+}
+
+### Hapus Pengeluaran
+DELETE http://127.0.0.1:8000/api/expenses/1
+Accept: application/json
+
+### Pengeluaran 1
+POST http://127.0.0.1:8000/api/expenses
+Content-Type: application/json
+
+{
+    "name": "Makan Siang",
+    "amount": 30000,
+    "category": "Makanan",
+    "date": "2026-08-12",
+    "note": "Makan siang"
+}
+
+###
+
+### Pengeluaran 2
+POST http://127.0.0.1:8000/api/expenses
+Content-Type: application/json
+
+{
+    "name": "Ojek Online",
+    "amount": 20000,
+    "category": "Transportasi",
+    "date": "2026-08-12",
+    "note": "Pergi ke kampus"
+}
+
+###
+
+### Pengeluaran 3
+POST http://127.0.0.1:8000/api/expenses
+Content-Type: application/json
+
+{
+    "name": "Pulsa",
+    "amount": 50000,
+    "category": "Tagihan",
+    "date": "2026-08-11",
+    "note": "Isi pulsa"
+}
+
+###
+
+### Pengeluaran 4
+POST http://127.0.0.1:8000/api/expenses
+Content-Type: application/json
+
+{
+    "name": "Nonton Film",
+    "amount": 75000,
+    "category": "Hiburan",
+    "date": "2026-08-10",
+    "note": "Nonton bersama teman"
+}
+
+### Total Pengeluaran
+GET http://127.0.0.1:8000/api/expenses/summary
+Accept: application/json
+
+### Summary Pengeluaran
+GET http://127.0.0.1:8000/api/expenses/summary
+Accept: application/json
+
+### Pengeluaran Berdasarkan Kategori
+GET http://127.0.0.1:8000/api/expenses/categories
+Accept: application/json
